@@ -49,8 +49,16 @@
 (tool-bar-mode -1)
 (scroll-bar-mode -1)
 
+
 (add-to-list 'custom-theme-load-path "~/.emacs.d/themes")
-(load-theme 'dracula-pro-vanhelsing t)
+;; (load-theme 'dracula-pro-vanhelsing t)
+;; (load-theme 'modus-operandi-tinted t)
+(use-package au-themes
+  :vc (:url "https://github.com/szymonwilczek/au-themes"
+	    :branch "main"
+	    :rev :newest)
+  :config
+  (load-theme 'au-salina-day t))
 
 ;; Fonts
 ;; (set-frame-font "Cascadia Code")

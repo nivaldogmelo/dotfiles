@@ -88,8 +88,7 @@
 		  treemacs-width                         30
 		  treemacs-width-is-initially-locked     t
 		  treemacs-workspace-switch-cleanup      nil)
-	    (treemacs-follow-mode t)
-	    ;; (treemacs-project-follow-mode t)
+	    (treemacs-project-follow-mode t)
 	    (treemacs-indent-guide-mode t)
 	    (treemacs-filewatch-mode t)
 	    (treemacs-git-commit-diff-mode t)

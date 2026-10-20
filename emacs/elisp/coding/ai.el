@@ -7,10 +7,7 @@
 
 ;; AutoComplete
 (use-package copilot
-  :quelpa (copilot :fetcher github
-		   :repo "copilot-emacs/copilot.el"
-		   :branch "main"
-		   :files ("*.el"))
+  :ensure t
   :diminish
   :config
   (setq copilot-max-char -1))

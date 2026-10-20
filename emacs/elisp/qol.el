@@ -18,7 +18,7 @@
   (setq evil-want-keybinding nil)
   (setq evil-esc-delay 0)
   :bind
-  ("C-i" . 'evil-normal-state)
+  ;;("C-i" . 'evil-normal-state)
   ("<f9>" . 'evil-local-mode)
   :config
   (evil-mode 1))
