@@ -27,6 +27,7 @@ set textwidth=80        " For the cursor onto a new line after 80 characters
 " Enable syntax highlight
 syntax on
 
+
 " Confs for git
 autocmd FileType gitcommit set textwidth=72
 
@@ -54,8 +55,6 @@ set foldmarker={,}
 set foldlevelstart=99
 set foldlevel=99
 highlight Folded ctermbg=Black ctermfg=Green
-
-
 
 " Set automatic expansion of parenthesis/brackets/etc
 ino " ""<left>
@@ -93,9 +92,21 @@ Plugin 'vim-airline/vim-airline'
 " Wakatime
 Plugin 'wakatime/vim-wakatime'
 
+" Theme
+" Plugin 'dracula/vim',{'name':'dracula'}
+Plugin 'c9rgreen/vim-colors-modus'
+
 " All plugins must be added before the following line
 call vundle#end()
 filetype plugin indent on
+
+" Theme
+"packadd! dracula_pro
+syntax enable
+""let g:modus_variant = 'tinted'
+""colorscheme modus
+"let g:dracula_colorterm = 0
+""colorscheme dracula_pro_van_helsing
 
 " Yaml file handling
 autocmd FileType yaml setlocal ts=2 sts=2 sw=2 expandtab

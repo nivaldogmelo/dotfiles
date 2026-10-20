@@ -1,10 +1,12 @@
-theme = dracula
+theme = modus-operandi-tinted
 
 font-family = "CaskaydiaCove Nerd Font"
 font-size = 15
 
-background-opacity = 0.9
+background-opacity = 0.6
 
 cursor-style = "block"
 
 window-decoration = "none"
+
+gtk-single-instance = false

@@ -404,8 +404,6 @@
   ;; (dap-tooltip-mode 1)
   ;; (tooltip-mode 1)
   ;; (dap-ui-controls-mode 1))
-
-(require 'dap-gdb)
  
 (provide 'lsp)
 ;;; lsp.el ends here
