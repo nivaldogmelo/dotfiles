@@ -132,6 +132,10 @@ If ECA is not running this will call `eca' to initialize it."
       (eca-chat-toggle-window)
     (call-interactively #'eca)))
 
+(use-package
+  pilish
+  :ensure t)
+
 ;; -Agent
 
 (provide 'ai)

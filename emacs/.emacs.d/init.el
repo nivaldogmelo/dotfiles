@@ -26,7 +26,7 @@
 
 (require 'init-package)
 
-(require 'init-server)
+;; (require 'init-server)
 
 (require 'init-internal)
 
